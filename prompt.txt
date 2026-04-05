@@ -1,0 +1,149 @@
+
+---
+
+
+**Quiero que diseñes la interfaz completa de una página web one PAGE para mi producto “GlucoSense”, siguiendo exactamente estas instrucciones. ten en cuenta que es un one page, no debe coontener links a otras paginas no creadas. NO incluyas carrito de compra ya que esa opcion no esta disponible. los precios son para presentar el producto:**
+
+---
+
+## **🎨 PALETA DE COLORES**
+
+Usá estos colores así:
+
+* **Texto:** negro puro (#000000)
+* **Fondos:**
+
+  * #A9D9D0
+  * #F2E7DC
+* **Color primario:** #027373
+* **Color secundario:** #038C7F
+* **Color highlight:** #FFA930
+
+Quiero un estilo **moderno, limpio, accesible, tecnológico**, orientado a personas con diabetes y adultos mayores.
+
+---
+
+## **🔝 HEADER**
+
+Crear un header fijo con:
+
+* Logo a la izquierda (simple, minimalista)
+* Menú a la derecha con links:
+  **Productos – Nosotros – Contacto**
+
+Usar color primario (#027373) con hover en color secundario (#038C7F).
+
+---
+
+## **🟩 SECCIÓN HERO / PRESENTACIÓN**
+
+Fondo: #A9D9D0
+Texto centrado.
+
+Elementos:
+
+* Slogan en grande: **“Salud sin dolor”**
+* Imagen dispositivo + app (te la adjunto) a la derecha o centrada.
+* Subtexto:
+  **“Monitorea tu glucosa de forma rápida, indolora y reutilizable.”**
+* Botón destacado “Conocé GlucoSense” en color highlight #FFA930 QUE TE LLEVA A LA SEECION PRODCUTO PRINCIPAL
+
+---
+
+## **⌚ SECCIÓN PRODUCTO PRINCIPAL – DESCRIPCIÓN**
+
+Título: **“GlucoSense: tu salud en tu muñeca”**
+
+Presentar el producto como un kit integral. Incluir:
+
+**Glucómetro wearable no invasivo:**
+
+* Dispositivo tipo reloj
+* App móvil vinculada para visualización de datos en tiempo real
+* Conectividad Bluetooth
+* Monitoreo remoto para familiares
+* Manual de uso
+* Soporte técnico inicial
+* Funda de transporte
+* Cable de carga USB-C
+* **Precio: 280 USD**
+
+Diseñar esta sección con tarjetas y un layout limpio. Usar colores #F2E7DC + primario.
+
+---
+
+## **📱 SECCIÓN APP PREMIUM**
+
+Título: **“Aplicación Premium para acompañarte todos los días”**
+
+Contenido a mostrar:
+
+* Monitoreo continuo con análisis e interpretación de IA
+* Dashboards e historial con nube
+* Alertas por picos glucémicos + guía de acción
+* Datos listos para tu diabetólogo en PDF
+* Recordatorios (mediciones, medicación, turnos)
+* Sección educativa diabetológica
+
+Precio mensual: **8 USD**
+
+Añadí íconos claros para cada funcionalidad y un botón desactivado “En desarrollo”.
+
+---
+
+## **💡 SECCIÓN: ¿POR QUÉ ELEGIR GLUCOSENSE?**
+
+Hacer dos columnas:
+
+1. **Beneficios del dispositivo**
+2. **Beneficios de la app**
+
+Reescribí los beneficios en **2da persona**, enfocados en el cliente, estilo persuasivo.
+
+### Beneficios del dispositivo (versión optimizada ya en 2da persona):
+
+1. **Medís tu glucosa de manera más fácil y frecuente.**
+   Podés controlar tus niveles sin molestias, lo que te ayuda a cumplir con lo recomendado por tu profesional de salud.
+
+2. **Te olvidás del dolor y la incomodidad.**
+   Al ser un sistema totalmente no invasivo, dejás atrás las punciones y las lancetas.
+
+3. **Ahorrás dinero a largo plazo.**
+   No necesitás comprar tiras reactivas ni consumibles, reduciendo muchísimo tus gastos mensuales.
+
+4. **Ganás autonomía sobre tu tratamiento.**
+   Ves tus tendencias, registrás tus mediciones y recibís asistencia directa desde la app.
+
+5. **Reducís el riesgo de complicaciones.**
+   Un mejor control glucémico diario te ayuda a evitar problemas cardiovasculares, renales o neurológicos.
+
+6. **Ahorrás tiempo y trámites.**
+   Dejás de depender de farmacias, obras sociales y pedidos de insumos. El control vuelve a estar en tus manos.
+
+---
+
+## **💡 SECCIÓN: NOSOTROS**
+
+Incluye:
+
+*Equipo en dos tarjetas contenedores con nuestras imagenes (pon los placeholders redondos y nosotros aniadimos laS IMG CORRESPONDENTES):
+    -Francisco Lo Cascio – CTO
+    Co-creador de GlucoSense. Se especializa en el desarrollo de hardware, algoritmos de medición y la integración tecnológica del dispositivo. Su enfoque está puesto en crear soluciones de salud accesibles, precisas y orientadas al usuario.
+
+    -Victoria Sarach – CEO
+    Co-creadora de GlucoSense. Responsable del diseño y la arquitectura de la aplicación móvil, la experiencia de usuario y la conectividad del ecosistema digital. Su trabajo impulsa la usabilidad, la seguridad y la innovación dentro de la plataforma.
+
+## **📨 FOOTER**
+
+Incluye:
+
+* Logo
+* Links rápidos
+* Redes sociales (solo instagram: https://share.google/gpeecYUvFwz2Gk3sr)
+* Contacto (Saolo whatsapp: +54 351 767 2622)
+* Copyright
+
+Fondo en #027373 con texto en #F2E7DC.
+
+---
+

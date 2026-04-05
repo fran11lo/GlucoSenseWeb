@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlucoSense</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #000000;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: #027373;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+            box-sizing: border-box;
+            z-index: 1000;
+        }
+
+        header .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        header nav a {
+            color: white;
+            margin-left: 25px;
+            margin-right: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        header nav a:hover {
+            color: #038C7F;
+        }
+
+        section {
+            padding: 100px 40px;
+        }
+
+        /* #hero {
+            background: #f8f9fb;
+            text-align: center;
+            padding-top: 130px;
+        }
+
+        #slogan {
+            color: #038C7F;
+            font-weight: bold;
+            font-size: 5em
+        }
+
+        #hero img {
+            width: 300px;
+            margin-top: 20px;
+        }*/
+
+        #hero {
+            background: #f8f9fb;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 80vh;
+            width: 100%;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+
+        .hero-text {
+            width: 70%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+
+        }
+
+        #slogan {
+            color: #038C7F;
+            font-weight: bold;
+            font-size: 5em
+        }
+
+        .hero-image {
+            width: 30%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 16px;
+        }
+
+
+        .btn {
+            background: #FFA930;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            width: fit-content;
+            align-self: center;
+            font-size: 17px;
+        }
+
+        .img2 {
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 20px;
+            align-self: center;
+        }
+
+        .card {
+            background: #F2E7DC;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        #app button {
+            background: grey;
+            cursor: not-allowed;
+        }
+
+        #beneficios {
+            display: grid;
+            grid-template-rows: repeat(auto-fit, minmax(1fr, 1fr));
+            gap: 40px;
+            padding-top: 40px !important;
+        }
+
+        #beneficios h1 {
+            margin: 0 auto 10px auto !important;
+            padding: 0 !important;
+            height: auto !important;
+            line-height: 1.2 !important;
+            display: block !important;
+        }
+
+        /*#nosotros .persona {
+            text-align: center;
+            background: #027373;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        #nosotros img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: #ccc;
+        }*/
+
+        #nosotros {
+            padding: 60px 40px;
+        }
+
+        .cards-grid-persona {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+        }
+
+        #nosotros .persona {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            width: 45%;
+            background: #F2E7DC;
+            padding: 25px;
+            border-radius: 10px;
+            box-sizing: border-box;
+            text-align: left;
+        }
+
+        #nosotros .persona img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        #nosotros .persona .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        #nosotros .persona h3 {
+            margin: 0 0 10px 0;
+            font-size: 30px;
+        }
+
+        #nosotros .persona p {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        footer {
+            background: #027373;
+            color: #F2E7DC;
+            padding: 40px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #F2E7DC;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">GlucoSense</div>
+        <nav>
+            <a href="#producto">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#footer">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-text">
+            <h1 id="slogan">Salud, sin dolor</h1>
+            <p>Monitorea tu glucosa de forma rápida, indolora y reutilizable.</p>
+            <button class="btn" onclick="document.getElementById('producto').scrollIntoView()">
+                Conocé GlucoSense
+            </button>
+        </div>
+
+        <div class="hero-image">
+            <img src="img/dispmunieca.jpeg" alt="Dispositivo GlucoSense">
+        </div>
+    </section>
+
+    <section id="producto" style="background:#F2E7DC; padding:120px 40px; text-align:center;">
+
+        <div class="container" style="max-width: 1100px; margin: auto;"></div>
+
+        <div
+            style="background:#027373; color:white; display:inline-block; padding:6px 18px; border-radius:12px; font-weight:bold; margin-bottom:25px;">
+            Kit Completo
+        </div>
+
+        <h2 style="font-size:38px; color:#000; margin-top:0;">Todo lo que necesitás incluido</h2>
+        <p style="max-width:700px; margin:0 auto 50px; font-size:18px; color:#333;">
+            Con GlucoSense recibís un kit integral diseñado para que empieces a cuidar tu salud desde el primer día.
+        </p>
+
+        <!-- GRID 3x2 igual que la sección de la app -->
+        <div class="grid"
+            style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; max-width: 1100px; margin: 0 auto;">
+
+            <!-- CARD 1 -->
+            <div class="card" style="background: #fff; padding: 25px; border-radius: 14px; 
+      display: flex; align-items: flex-start; gap: 15px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 0;">
+                <img src="https://cdn-icons-png.flaticon.com/512/4712/4712100.png" style="width: 38px; height: 38px;">
+                <div>
+                    <h3 style="font-size:1.2rem; font-weight:700; margin:0 0 6px;">
+                        Monitoreo continuo con IA
+                    </h3>
+                    <p style="margin:0; color:#444;">Interpretación inteligente de tus mediciones para entender tus
+                        tendencias.</p>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="card" style="background: #fff; padding: 25px; border-radius: 14px; 
+      display: flex; align-items: flex-start; gap: 15px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 0;">
+                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" style="width: 38px; height: 38px;">
+                <div>
+                    <h3 style="font-size:1.2rem; font-weight:700; margin:0 0 6px;">
+                        Historial en la nube
+                    </h3>
+                    <p style="margin:0; color:#444;">Accedé a tus registros desde cualquier dispositivo cuando lo
+                        necesites.</p>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="card" style="background: #fff; padding: 25px; border-radius: 14px; 
+      display: flex; align-items: flex-start; gap: 15px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 0;">
+                <img src="https://cdn-icons-png.flaticon.com/512/1483/1483336.png" style="width: 38px; height: 38px;">
+                <div>
+                    <h3 style="font-size:1.2rem; font-weight:700; margin:0 0 6px;">
+                        Alertas por picos glucémicos
+                    </h3>
+                    <p style="margin:0; color:#444;">Notificaciones inteligentes para actuar rápidamente.</p>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="card" style="background: #fff; padding: 25px; border-radius: 14px; 
+      display: flex; align-items: flex-start; gap: 15px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 0;">
+                <img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" style="width: 38px; height: 38px;">
+                <div>
+                    <h3 style="font-size:1.2rem; font-weight:700; margin:0 0 6px;">
+                        Informes PDF
+                    </h3>
+                    <p style="margin:0; color:#444;">Compartí reportes completos con tu diabetólogo en un toque.</p>
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="card" style="background: #fff; padding: 25px; border-radius: 14px; 
+      display: flex; align-items: flex-start; gap: 15px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 0;">
+                <img src="https://cdn-icons-png.flaticon.com/512/1827/1827370.png" style="width: 38px; height: 38px;">
+                <div>
+                    <h3 style="font-size:1.2rem; font-weight:700; margin:0 0 6px;">
+                        Recordatorios inteligentes
+                    </h3>
+                    <p style="margin:0; color:#444;">Recordatorios de medicación, turnos y hábitos saludables.</p>
+                </div>
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="card" style="background: #fff; padding: 25px; border-radius: 14px; 
+      display: flex; align-items: flex-start; gap: 15px; 
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 0;">
+                <img src="https://cdn-icons-png.flaticon.com/512/2995/2995101.png" style="width: 38px; height: 38px;">
+                <div>
+                    <h3 style="font-size:1.2rem; font-weight:700; margin:0 0 6px;">
+                        Educación diabetológica
+                    </h3>
+                    <p style="margin:0; color:#444;">Contenido verificado para acompañarte día a día.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CAJA DE PRECIO -->
+        <div style="
+      background:#027373; 
+      color:white; 
+      margin-top:60px; 
+      padding:35px 30px; 
+      border-radius:16px; 
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      max-width:850px; 
+      margin-left:auto; 
+      margin-right:auto;
+  ">
+            <div style="text-align:left;">
+                <h3 style="margin:0; font-size:24px;">Kit GlucoSense Completo</h3>
+                <p style="margin:5px 0 0;">Todo lo anterior incluido. Sin costos ocultos. Sin consumibles adicionales.
+                </p>
+            </div>
+            <div style="font-size:32px; font-weight:bold;">USD 280</div>
+            <button class="btn" style="font-size:18px;">Comprar ahora</button>
+        </div>
+
+        <img class="img2" src="img/dispositivoprincipal.jpeg" alt="Dispositivo con App">
+
+        </div>
+    </section>
+
+    <section id="app" style="padding: 60px 20px; background: #f8f9fb;">
+        <div class="container" style="max-width: 1100px; margin: auto;">
+            <h2 style="font-size: 2.4rem; font-weight: 700; text-align: center; margin-bottom: 40px; color: #1a1a1a;">
+                Aplicación Premium para acompañarte todos los días
+            </h2>
+
+            <div class="grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px;">
+
+                <!-- CARD 1 -->
+                <div class="card"
+                    style="background: #fff; padding: 25px; border-radius: 14px; display: flex; align-items: flex-start; gap: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1048/1048949.png"
+                        style="width: 38px; height: 38px;">
+                    <div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0 0 6px;">Monitoreo continuo con IA</h3>
+                        <p style="margin: 0; color: #444;">Análisis inteligente de tus mediciones para detectar
+                            variaciones importantes en tus niveles.</p>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="card"
+                    style="background: #fff; padding: 25px; border-radius: 14px; display: flex; align-items: flex-start; gap: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png"
+                        style="width: 38px; height: 38px;">
+                    <div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0 0 6px;">Historial completo</h3>
+                        <p style="margin: 0; color: #444;">Visualizá tu progreso, compará días y organizá tendencias
+                            glucémicas.</p>
+                    </div>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="card"
+                    style="background: #fff; padding: 25px; border-radius: 14px; display: flex; align-items: flex-start; gap: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1827/1827272.png"
+                        style="width: 38px; height: 38px;">
+                    <div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0 0 6px;">Alertas inteligentes</h3>
+                        <p style="margin: 0; color: #444;">Notificaciones personalizadas cuando tus niveles salen del
+                            rango recomendado.</p>
+                    </div>
+                </div>
+
+                <!-- CARD 4 -->
+                <div class="card"
+                    style="background: #fff; padding: 25px; border-radius: 14px; display: flex; align-items: flex-start; gap: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4221/4221419.png"
+                        style="width: 38px; height: 38px;">
+                    <div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0 0 6px;">Consejos personalizados</h3>
+                        <p style="margin: 0; color: #444;">Recomendaciones según tu día, tus hábitos y tus niveles
+                            previos.</p>
+                    </div>
+                </div>
+
+                <!-- CARD 5 -->
+                <div class="card"
+                    style="background: #fff; padding: 25px; border-radius: 14px; display: flex; align-items: flex-start; gap: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                        style="width: 38px; height: 38px;">
+                    <div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0 0 6px;">Perfiles para familiares</h3>
+                        <p style="margin: 0; color: #444;">Ideal para acompañar a personas mayores o niños con diabetes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CARD 6 -->
+                <div class="card"
+                    style="background: #fff; padding: 25px; border-radius: 14px; display: flex; align-items: flex-start; gap: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+                    <img src="https://cdn-icons-png.flaticon.com/512/992/992700.png" style="width: 38px; height: 38px;">
+                    <div>
+                        <h3 style="font-size: 1.2rem; font-weight: 700; margin: 0 0 6px;">Integración con profesionales
+                        </h3>
+                        <p style="margin: 0; color: #444;">Compartí tus reportes fácilmente con tu médico o
+                            nutricionista.</p>
+                    </div>
+                </div>
+
+            </div>
+            <img class="img2" src="img/app.png" alt="Dispositivo GlucoSense">
+        </div>
+    </section>
+
+    <section id="beneficios">
+        <h1 style="text-align:center; color:#027373; margin-bottom:5px;">¿Por qué elegir GlucoSense?</h1>
+        <p style="text-align:center; max-width:700px; margin:0 auto 5px;">Descubrí todo lo que ganás al elegir una vida
+            sin pinchazos y con tecnología de última generación.</p>
+
+        <div class="benefits-container" style="display:flex; flex-wrap:wrap; gap:40px; justify-content:center;">
+
+            <div class="benef-card"
+                style="flex:1; min-width:320px; background:#fff; border-radius:18px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+                <div
+                    style="background:#038C7F; color:white; padding:15px 25px; border-radius:18px 18px 0 0; font-weight:bold; display:flex; align-items:center; gap:10px;">
+                    <span>📘</span> Beneficios del dispositivo
+                </div>
+                <div style="padding:25px;">
+                    <ul style="list-style:none; padding:0; margin:0;">
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Medís tu glucosa de manera más fácil y frecuente.</b> Podés controlar tus niveles
+                                sin molestias, lo que te ayuda a cumplir con lo recomendado por tu profesional de salud.
+                            </div>
+                        </li>
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Te olvidás del dolor y la incomodidad.</b> Al ser un sistema totalmente no invasivo,
+                                dejás atrás las punciones y las lancetas.</div>
+                        </li>
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Ahorrás dinero a largo plazo.</b> No necesitás comprar tiras reactivas ni
+                                consumibles.</div>
+                        </li>
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Ganás autonomía sobre tu tratamiento.</b> Ves tus tendencias, registrás tus
+                                mediciones y recibís asistencia desde la app.</div>
+                        </li>
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Reducís riesgos de complicaciones.</b> Un mejor control diario ayuda a prevenir
+                                problemas cardiovasculares, renales o neurológicos.</div>
+                        </li>
+                        <li style="margin-bottom:5px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Ahorrás tiempo y trámites.</b> Dejás de depender de farmacias y pedidos de insumos.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="benef-card"
+                style="flex:1; min-width:320px; background:#fff; border-radius:18px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+                <div
+                    style="background:#038C7F; color:white; padding:15px 25px; border-radius:18px 18px 0 0; font-weight:bold; display:flex; align-items:center; gap:10px;">
+                    <span>📱</span> Beneficios de la app
+                </div>
+                <div style="padding:25px;">
+                    <ul style="list-style:none; padding:0; margin:0;">
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Entendés tu glucosa en tiempo real.</b> La IA interpreta tus mediciones para que
+                                siempre sepas qué está pasando.</div>
+                        </li>
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Nunca perdés un dato importante.</b> Dashboards completos y nube accesible cuando la
+                                necesites.</div>
+                        </li>
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Reaccionás a tiempo ante emergencias.</b> Alertas por picos glucémicos y guía
+                                inmediata de acción.</div>
+                        </li>
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Llegás mejor preparado a cada consulta.</b> Informes PDF listos para tu diabetólogo.
+                            </div>
+                        </li>
+                        <li style="margin-bottom:18px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Cumplís tu tratamiento sin esfuerzo.</b> Recordatorios de medicación y turnos
+                                médicos.</div>
+                        </li>
+                        <li style="margin-bottom:5px; display:flex; gap:10px; align-items:flex-start;">
+                            <span>✔️</span>
+                            <div><b>Aprendés sobre tu diabetes a tu ritmo.</b> Sección educativa con contenido
+                                confiable.</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="nosotros">
+        <h2>Nosotros</h2>
+
+        <div class="cards-grid-persona">
+            <div class="persona">
+                <img src="img/fran.jpeg" alt="Foto Francisco" />
+                <div class="info">
+                    <h3>Francisco Lo Cascio – CTO</h3>
+                    <p>
+                        Co-creador de GlucoSense. Especialista en hardware,
+                        algoritmos y tecnología aplicada a la salud.
+                    </p>
+                </div>
+            </div>
+
+            <div class="persona">
+                <img src="img/viki.jpeg" alt="Foto Victoria" />
+                <div class="info">
+                    <h3>Victoria Sarach – CEO</h3>
+                    <p>
+                        Co-creadora de GlucoSense. Responsable de la app,
+                        la experiencia de usuario y la conectividad del sistema.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <h3>GlucoSense</h3>
+        <p><a href="#producto">Productos</a> | <a href="#nosotros">Nosotros</a></p>
+        <p>Instagram: <a href="https://share.google/gpeecYUvFwz2Gk3sr">@glucosense</a></p>
+        <p>WhatsApp: +54 351 767 2622</p>
+        <p>© GlucoSense 2026</p>
+    </footer>
+
+    <script>
+        // JS básico si se necesita
+    </script>
+
+</body>
+
+</html>
